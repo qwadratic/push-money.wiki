@@ -1,1 +1,0 @@
-spending api descr
